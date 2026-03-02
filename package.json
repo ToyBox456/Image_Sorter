@@ -1,8 +1,10 @@
 {
-  "name": "react-example",
+  "name": "iamage-sorter",
+  "description": "이미지 분류 프로그램",
+  "author": "코우사기 <https://github.com/ToyBox456>",
   "main": "main.cjs",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
@@ -15,7 +17,8 @@
   },
   "build": {
     "appId": "com.example.imagesorter",
-    "productName": "AI Image Sorter",
+    "productName": "Image Sorter",
+    "copyright": "Copyright © 2026 코우사기. All rights reserved.", 
     "directories": {
       "output": "release"
     },
