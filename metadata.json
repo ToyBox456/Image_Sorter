@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Sorter",
+  "description": "A web-based tool to group and sort images locally using the File System Access API.",
+  "requestFramePermissions": []
+}
